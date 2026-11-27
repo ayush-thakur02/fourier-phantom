@@ -6,8 +6,8 @@ COPY . .
 RUN make
 
 FROM debian:bookworm-slim
-RUN useradd --system --uid 10001 --no-create-home fftforge
-COPY --from=build /src/bin/fftforge /usr/local/bin/fftforge
+RUN useradd --system --uid 10001 --no-create-home fourier-phantom
+COPY --from=build /src/bin/fourier-phantom /usr/local/bin/fourier-phantom
 USER 10001
-ENTRYPOINT ["/usr/local/bin/fftforge"]
+ENTRYPOINT ["/usr/local/bin/fourier-phantom"]
 CMD ["help"]

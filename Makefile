@@ -12,9 +12,9 @@ MAIN_OBJ := $(BUILD_DIR)/main.o
 TEST_SRC := $(wildcard tests/*.c)
 TEST_OBJ := $(patsubst tests/%.c,$(BUILD_DIR)/tests/%.o,$(TEST_SRC))
 BENCH_OBJ := $(BUILD_DIR)/bench.o
-TARGET := $(BIN_DIR)/fftforge
-TEST_BIN := $(BIN_DIR)/test_fftforge
-BENCH_BIN := $(BIN_DIR)/bench_fftforge
+TARGET := $(BIN_DIR)/fourier-phantom
+TEST_BIN := $(BIN_DIR)/test_fourier-phantom
+BENCH_BIN := $(BIN_DIR)/bench_fourier-phantom
 
 .PHONY: all test bench asan ubsan valgrind clean
 

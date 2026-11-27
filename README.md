@@ -1,4 +1,4 @@
-# fftforge
+# fourier-phantom
 
 FFT, Bluestein arbitrary-size transforms, real-input transforms, and convolution in C11,
 implemented from scratch with no FFT library.
@@ -46,36 +46,36 @@ Analysis targets: `make asan`, `make ubsan`, `make valgrind`.
 ### Docker
 
 ```bash
-docker build -t fftforge .
-docker run --rm fftforge help
+docker build -t fourier-phantom .
+docker run --rm fourier-phantom help
 ```
 
 ## Usage
 
 ```bash
 # Compare FFT vs naive DFT at one size, including Bluestein for primes
-bin/fftforge check --n 31
+bin/fourier-phantom check --n 31
 
 # Compare FFT convolution with direct convolution
-bin/fftforge conv --n 1024 --m 128 --kind sinusoid
+bin/fourier-phantom conv --n 1024 --m 128 --kind sinusoid
 
 # Transform a signal and report the peak frequency bin
-bin/fftforge demo --n 1024 --kind sinusoid --freq 50 --rate 1024
+bin/fourier-phantom demo --n 1024 --kind sinusoid --freq 50 --rate 1024
 
 # Time radix-2 sizes
-bin/fftforge bench
+bin/fourier-phantom bench
 ```
 
 Example output is **illustrative** and was not produced by running the code:
 
 ```text
-$ bin/fftforge check --n 31
+$ bin/fourier-phantom check --n 31
 n=31 max_fft_error=3.42e-14 inverse_ok=1
 
-$ bin/fftforge conv --n 1024 --m 128
+$ bin/fourier-phantom conv --n 1024 --m 128
 n=1024 m=128 output=1151 max_conv_error=8.11e-14
 
-$ bin/fftforge demo --n 1024 --kind sinusoid --freq 50 --rate 1024
+$ bin/fourier-phantom demo --n 1024 --kind sinusoid --freq 50 --rate 1024
 n=1024 kind=1 peak_bin=50 peak_frequency=50.000 peak_magnitude=512.000000
 ```
 

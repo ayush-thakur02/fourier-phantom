@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef FFTFORGE_SIGNAL_H
-#define FFTFORGE_SIGNAL_H
+#ifndef FOURIER_PHANTOM_SIGNAL_H
+#define FOURIER_PHANTOM_SIGNAL_H
 
 #include <stddef.h>
 #include <stdint.h>
@@ -16,4 +16,4 @@ int signal_generate(double *output, size_t count, SignalKind kind, double freque
                     double sample_rate, uint64_t seed);
 int signal_max_abs(const double *values, size_t count, size_t *index, double *value);
 
-#endif /* FFTFORGE_SIGNAL_H */
+#endif /* FOURIER_PHANTOM_SIGNAL_H */

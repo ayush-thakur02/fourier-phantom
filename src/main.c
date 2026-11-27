@@ -318,10 +318,10 @@ static int command_bench(const Options *options)
 static void print_usage(void)
 {
     (void)printf(
-        "fftforge - FFT, Bluestein, and convolution\n"
+        "fourier-phantom - FFT, Bluestein, and convolution\n"
         "\n"
         "USAGE:\n"
-        "  fftforge <command> [options]\n"
+        "  fourier-phantom <command> [options]\n"
         "\n"
         "COMMANDS:\n"
         "  check   Compare FFT against a naive DFT and round-trip\n"

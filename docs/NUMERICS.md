@@ -1,4 +1,4 @@
-# fftforge numerical notes
+# fourier-phantom numerical notes
 
 ## 1. DFT
 

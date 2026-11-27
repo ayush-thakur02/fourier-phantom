@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: MIT */
-#ifndef FFTFORGE_TEST_H
-#define FFTFORGE_TEST_H
+#ifndef FOURIER_PHANTOM_TEST_H
+#define FOURIER_PHANTOM_TEST_H
 
 #include <math.h>
 #include <stdio.h>
@@ -34,4 +34,4 @@
         failures += test_status != 0;                                         \
     } while (0)
 
-#endif /* FFTFORGE_TEST_H */
+#endif /* FOURIER_PHANTOM_TEST_H */
